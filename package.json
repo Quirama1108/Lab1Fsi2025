@@ -1,8 +1,8 @@
 {
-  "name": "lab-fsi",
+  "name": "aerolinea-virtual",
   "version": "0.0.1-SNAPSHOT",
   "private": true,
-  "description": "Description for Lab Fsi",
+  "description": "Description for Aerolinea Virtual",
   "license": "UNLICENSED",
   "scripts": {
     "app:start": "./mvnw -ntp --batch-mode",

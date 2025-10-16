@@ -7,7 +7,7 @@ import password, { reset, savePassword } from './password.reducer';
 
 describe('Password reducer tests', () => {
   beforeAll(() => {
-    TranslatorContext.registerTranslations('en', {});
+    TranslatorContext.registerTranslations('es', {});
   });
 
   describe('Common tests', () => {

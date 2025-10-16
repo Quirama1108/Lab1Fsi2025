@@ -32,9 +32,9 @@ spring:
       indent-output: true
   datasource:
     type: com.zaxxer.hikari.HikariDataSource
-    url: jdbc:mysql://localhost:3306/labFsi?useUnicode=true&characterEncoding=utf8&useSSL=false&useLegacyDatetimeCode=false&createDatabaseIfNotExist=true
+    url: jdbc:mysql://localhost:3306/aerolineaVirtual?useUnicode=true&characterEncoding=utf8&useSSL=false&useLegacyDatetimeCode=false&createDatabaseIfNotExist=true
     username: root
-    password:
+    password: root
     hikari:
       poolName: Hikari
       auto-commit: false
@@ -87,7 +87,7 @@ jhipster:
     authentication:
       jwt:
         # This token must be encoded using Base64 and be at least 256 bits long (you can type `openssl rand -base64 64` on your command line to generate a 512 bits one)
-        base64-secret: NWVkZTQwYWZkMDUwNWI4YTAxNmMxODVmOGZjZmZkN2JhMmY0ZmJmMGE0Y2E4YzIwM2Y5ZTA2Nzk3ODYyMWFkNDM3OWJjOGY1ZjBhYTViYWU2YTc1YWZjZTJmNGRmYWVmMDM2NDM1ZDhjYjBmMWUyNWMwNjMxNGU4YmExYWZjZTc=
+        base64-secret: ZjkwYWFmNWM3MDkyNDhkZjJhOTVlZmYwY2FhYTNhNDliNGUzMWFlOGUyNTY1NzM2YzE0M2M5YTU3N2Y3ODIzOWZhNTY4Y2Q4NDc4ZDdkZDA0MTdhOWVhZjJlOWRhYzgwMjhkMWIxYTk2YTFiY2U1N2EyZDRmOTg2YTkwNWNiYWM=
         # Token is valid 24 hours
         token-validity-in-seconds: 86400
         token-validity-in-seconds-for-remember-me: 2592000

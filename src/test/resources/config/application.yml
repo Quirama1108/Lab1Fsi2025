@@ -15,7 +15,7 @@
 
 spring:
   application:
-    name: labFsi
+    name: aerolineaVirtual
   # Replace by 'prod, faker' to add the faker context and have sample data loaded in production
   liquibase:
     contexts: test
@@ -36,13 +36,13 @@ spring:
           authorities-claim-name: auth
   task:
     execution:
-      thread-name-prefix: lab-fsi-task-
+      thread-name-prefix: aerolinea-virtual-task-
       pool:
         core-size: 1
         max-size: 50
         queue-capacity: 10000
     scheduling:
-      thread-name-prefix: lab-fsi-scheduling-
+      thread-name-prefix: aerolinea-virtual-scheduling-
       pool:
         size: 20
   thymeleaf:
@@ -59,9 +59,9 @@ server:
 # ===================================================================
 jhipster:
   clientApp:
-    name: 'labFsiApp'
+    name: 'aerolineaVirtualApp'
   mail:
-    from: labFsi@localhost.com
+    from: aerolineaVirtual@localhost.com
     base-url: http://127.0.0.1:8080
   logging:
     # To test json console appender
@@ -75,7 +75,7 @@ jhipster:
     authentication:
       jwt:
         # This token must be encoded using Base64 (you can type `echo 'secret-key'|base64` on your command line)
-        base64-secret: NWVkZTQwYWZkMDUwNWI4YTAxNmMxODVmOGZjZmZkN2JhMmY0ZmJmMGE0Y2E4YzIwM2Y5ZTA2Nzk3ODYyMWFkNDM3OWJjOGY1ZjBhYTViYWU2YTc1YWZjZTJmNGRmYWVmMDM2NDM1ZDhjYjBmMWUyNWMwNjMxNGU4YmExYWZjZTc=
+        base64-secret: ZjkwYWFmNWM3MDkyNDhkZjJhOTVlZmYwY2FhYTNhNDliNGUzMWFlOGUyNTY1NzM2YzE0M2M5YTU3N2Y3ODIzOWZhNTY4Y2Q4NDc4ZDdkZDA0MTdhOWVhZjJlOWRhYzgwMjhkMWIxYTk2YTFiY2U1N2EyZDRmOTg2YTkwNWNiYWM=
         # Token is valid 24 hours
         token-validity-in-seconds: 86400
         token-validity-in-seconds-for-remember-me: 86400

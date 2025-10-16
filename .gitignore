@@ -151,3 +151,12 @@ Desktop.ini
 ######################
 coverage/
 .nyc_output/
+
+######################
+# JHipster specific
+######################
+/.h2.db/
+/.h2.server.properties
+/.yo-rc.json
+/src/main/docker/sonar.yml
+/src/main/docker/keycloak.yml

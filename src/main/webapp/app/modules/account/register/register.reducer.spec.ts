@@ -15,7 +15,7 @@ describe('Creating account tests', () => {
   };
 
   beforeAll(() => {
-    TranslatorContext.registerTranslations('en', {});
+    TranslatorContext.registerTranslations('es', {});
   });
 
   it('should return the initial state', () => {

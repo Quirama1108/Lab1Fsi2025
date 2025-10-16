@@ -7,7 +7,7 @@ import account, { reset, updateAccount } from './settings.reducer';
 
 describe('Settings reducer tests', () => {
   beforeAll(() => {
-    TranslatorContext.registerTranslations('en', {});
+    TranslatorContext.registerTranslations('es', {});
   });
 
   describe('Common tests', () => {

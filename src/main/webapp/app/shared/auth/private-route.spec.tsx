@@ -12,7 +12,7 @@ const TestComp = () => <div>Test</div>;
 
 describe('private-route component', () => {
   beforeAll(() => {
-    TranslatorContext.registerTranslations('en', {
+    TranslatorContext.registerTranslations('es', {
       'error.http.403': 'You are not authorized to access this page.',
     });
   });

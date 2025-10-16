@@ -92,7 +92,7 @@ management:
 
 spring:
   application:
-    name: labFsi
+    name: aerolineaVirtual
   docker:
     compose:
       enabled: true
@@ -126,6 +126,7 @@ spring:
       hibernate.cache.use_second_level_cache: true
       hibernate.cache.use_query_cache: false
       hibernate.generate_statistics: false
+      hibernate.dialect: org.hibernate.dialect.MySQLDialect
       # modify batch size as necessary
       hibernate.jdbc.batch_size: 25
       hibernate.order_inserts: true
@@ -152,13 +153,13 @@ spring:
           authorities-claim-name: auth
   task:
     execution:
-      thread-name-prefix: lab-fsi-task-
+      thread-name-prefix: aerolinea-virtual-task-
       pool:
         core-size: 2
         max-size: 50
         queue-capacity: 10000
     scheduling:
-      thread-name-prefix: lab-fsi-scheduling-
+      thread-name-prefix: aerolinea-virtual-scheduling-
       pool:
         size: 2
   thymeleaf:
@@ -189,7 +190,7 @@ info:
 
 jhipster:
   clientApp:
-    name: 'labFsiApp'
+    name: 'aerolineaVirtualApp'
   # By default CORS is disabled. Uncomment to enable.
   # cors:
   #   allowed-origins: "http://localhost:8100,http://localhost:9000"
@@ -199,12 +200,12 @@ jhipster:
   #   allow-credentials: true
   #   max-age: 1800
   mail:
-    from: labFsi@localhost
+    from: aerolineaVirtual@localhost
   api-docs:
     default-include-pattern: /api/**
     management-include-pattern: /management/**
-    title: Lab Fsi API
-    description: Lab Fsi API documentation
+    title: Aerolinea Virtual API
+    description: Aerolinea Virtual API documentation
     version: 0.0.1
     terms-of-service-url:
     contact-name:
